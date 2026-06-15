@@ -1,0 +1,66 @@
+/* *{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+} */
+
+/* pseudo elements */
+/* pseudo classes */
+
+/* ul li:hover{
+    color: red;
+} */
+
+/* ul li:first-child{
+    color: red;
+}
+ul li:last-child{
+    color: red;
+} */
+
+/* ul li:nth-child(5){
+    color: red;
+} */
+/* ul li:nth-child(even){
+    color: red;
+} */
+/* ul li:nth-child(2n){
+    color: red;
+} */
+/* ul li:nth-child(2n + 1){
+    color: red;
+} */
+
+/* ul li:nth-child(odd){
+    color: red;
+} */
+
+/* p::first-letter{
+    color: red;
+    font-size: 50px;
+} */
+/* p::first-line{
+    color: red;
+} */
+
+p::selection {
+  background: red;
+  color: white;
+}
+
+/* a:active{
+    color: green;
+}
+ */
+
+/* a:visited{
+    color: red;
+ } */
+
+input:focus {
+  background: red;
+  width: 400px;
+}
+input::placeholder {
+  color: blue;
+}
